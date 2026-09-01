@@ -4,7 +4,7 @@ const CALENDLY = "https://calendly.com/viewflow-system/30min";
 export default function Footer() {
   return (
     <footer style={{
-      background: "rgba(2,5,14,0.95)", borderTop: "1px solid rgba(0,212,255,0.08)",
+      background: "rgba(2,5,14,0.95)", borderTop: "1px solid rgba(212,175,55,0.08)",
       padding: "60px 0 32px",
     }}>
       <div style={{ maxWidth: 1200, margin: "0 auto", padding: "0 24px" }}>
@@ -14,12 +14,12 @@ export default function Footer() {
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 16 }}>
               <div style={{
-                width: 36, height: 36, background: "linear-gradient(135deg,#00d4ff,#7c3aed)",
+                width: 36, height: 36, background: "linear-gradient(135deg,#d4af37,#a67c00)",
                 borderRadius: 9, display: "flex", alignItems: "center", justifyContent: "center",
-                fontWeight: 900, fontSize: 17, color: "#fff",
+                fontWeight: 900, fontSize: 17, color: "#020817",
               }}>V</div>
               <span style={{ fontSize: 16, fontWeight: 800, color: "#f1f5f9", letterSpacing: "-0.02em" }}>
-                ViewFlow <span style={{ color: "#00d4ff" }}>Systems</span>
+                ViewFlow <span style={{ color: "#d4af37" }}>Systems</span>
               </span>
             </div>
             <p style={{ fontSize: 14, color: "#475569", lineHeight: 1.7, marginBottom: 20, maxWidth: 240 }}>
@@ -51,7 +51,7 @@ export default function Footer() {
             ].map(item => (
               <div key={item.label} style={{ marginBottom: 10 }}>
                 <a href={item.href} style={{ fontSize: 14, color: "#475569", textDecoration: "none", transition: "color 0.2s" }}
-                  onMouseEnter={e => e.currentTarget.style.color = "#00d4ff"}
+                  onMouseEnter={e => e.currentTarget.style.color = "#d4af37"}
                   onMouseLeave={e => e.currentTarget.style.color = "#475569"}
                 >{item.label}</a>
               </div>
@@ -65,7 +65,7 @@ export default function Footer() {
               Book a free 30-minute audit and see exactly how many viewings you're losing.
             </p>
             <a href={CALENDLY} target="_blank" rel="noopener noreferrer" style={{
-              display: "inline-block", background: "linear-gradient(135deg,#00d4ff,#0099cc)",
+              display: "inline-block", background: "linear-gradient(135deg,#d4af37,#a67c00)",
               color: "#020817", fontWeight: 800, padding: "12px 24px",
               borderRadius: 8, textDecoration: "none", fontSize: 14,
               transition: "all 0.3s ease",
@@ -82,7 +82,7 @@ export default function Footer() {
           display: "flex", flexWrap: "wrap", alignItems: "center",
           justifyContent: "space-between", gap: 16,
         }}>
-          <p style={{ fontSize: 13, color: "#334155" }}>© 2025 ViewFlow Systems. All rights reserved.</p>
+          <p style={{ fontSize: 13, color: "#334155" }}>© 2026 ViewFlow Systems. All rights reserved.</p>
           <p style={{ fontSize: 13, color: "#334155" }}>
             <a href="https://viewflow-system.com" style={{ color: "#334155", textDecoration: "none" }}>viewflow-system.com</a>
           </p>

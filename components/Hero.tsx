@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 const CALENDLY = "https://calendly.com/viewflow-system/30min";
 const WORDS = ["Predictable", "Automated", "Scalable", "Unstoppable"];
@@ -30,22 +30,12 @@ export default function Hero() {
     return () => clearTimeout(t);
   }, [charIdx, deleting, wordIdx]);
 
-  // Counters
-  const [counts, setCounts] = useState({ views: 0, rate: 0, agents: 0 });
-  const ran = useRef(false);
-  useEffect(() => {
-    if (ran.current) return;
-    ran.current = true;
-    const targets = { views: 847, rate: 94, agents: 200 };
-    let step = 0;
-    const timer = setInterval(() => {
-      step++;
-      const p = step / 60;
-      const e = 1 - Math.pow(1 - p, 3);
-      setCounts({ views: Math.floor(targets.views * e), rate: Math.floor(targets.rate * e), agents: Math.floor(targets.agents * e) });
-      if (step >= 60) clearInterval(timer);
-    }, 33);
-  }, []);
+  // Honest, non-outcome stats — what the product does, not unproven results
+  const stats = [
+    { val: "Minutes", label: "First Response Time", sub: "Every single lead" },
+    { val: "24/7", label: "Always-On Follow-Up", sub: "Nights & weekends too" },
+    { val: "48hrs", label: "Time to Go Live", sub: "Signup to automation" },
+  ];
 
   return (
     <section style={{
@@ -57,18 +47,18 @@ export default function Hero() {
       <div className="grid-bg" style={{ position: "absolute", inset: 0, pointerEvents: "none" }} />
       <div style={{
         position: "absolute", inset: 0, pointerEvents: "none",
-        background: "radial-gradient(ellipse 80% 55% at 50% -5%, rgba(0,212,255,0.13) 0%, transparent 60%), radial-gradient(ellipse 50% 40% at 80% 70%, rgba(124,58,237,0.07) 0%, transparent 55%)",
+        background: "radial-gradient(ellipse 80% 55% at 50% -5%, rgba(212,175,55,0.13) 0%, transparent 60%), radial-gradient(ellipse 50% 40% at 80% 70%, rgba(166,124,0,0.07) 0%, transparent 55%)",
       }} />
 
       {/* Floating orbs */}
       <div className="float" style={{
         position: "absolute", top: "22%", right: "8%", width: 280, height: 280,
-        background: "radial-gradient(circle, rgba(0,212,255,0.06) 0%, transparent 70%)",
+        background: "radial-gradient(circle, rgba(212,175,55,0.06) 0%, transparent 70%)",
         borderRadius: "50%", filter: "blur(45px)", pointerEvents: "none",
       }} />
       <div className="float-slow" style={{
         position: "absolute", bottom: "15%", left: "4%", width: 200, height: 200,
-        background: "radial-gradient(circle, rgba(124,58,237,0.08) 0%, transparent 70%)",
+        background: "radial-gradient(circle, rgba(166,124,0,0.08) 0%, transparent 70%)",
         borderRadius: "50%", filter: "blur(40px)", pointerEvents: "none",
       }} />
 
@@ -77,12 +67,12 @@ export default function Hero() {
         {/* Badge */}
         <div style={{
           display: "inline-flex", alignItems: "center", gap: 8,
-          background: "rgba(0,212,255,0.07)", border: "1px solid rgba(0,212,255,0.22)",
+          background: "rgba(212,175,55,0.07)", border: "1px solid rgba(212,175,55,0.22)",
           borderRadius: 100, padding: "6px 18px", marginBottom: 32,
         }}>
-          <span className="pulse-dot" style={{ width: 6, height: 6, borderRadius: "50%", background: "#00d4ff", display: "inline-block" }} />
-          <span style={{ fontSize: 13, fontWeight: 700, color: "#00d4ff", letterSpacing: "0.06em", textTransform: "uppercase" }}>
-            South Africa's #1 Real Estate Pipeline System
+          <span className="pulse-dot" style={{ width: 6, height: 6, borderRadius: "50%", background: "#d4af37", display: "inline-block" }} />
+          <span style={{ fontSize: 13, fontWeight: 700, color: "#d4af37", letterSpacing: "0.06em", textTransform: "uppercase" }}>
+            AI Pipeline System for South African Real Estate Agents
           </span>
         </div>
 
@@ -124,38 +114,30 @@ export default function Hero() {
           </a>
         </div>
 
-        {/* Stats */}
+        {/* Stats — honest, product-fact based */}
         <div style={{
           display: "flex", flexWrap: "wrap",
           background: "rgba(15,23,41,0.85)", backdropFilter: "blur(20px)",
-          border: "1px solid rgba(0,212,255,0.12)", borderRadius: 16,
+          border: "1px solid rgba(212,175,55,0.12)", borderRadius: 16,
           overflow: "hidden", maxWidth: 680,
         }}>
-          {[
-            { val: `${counts.views}+`, label: "Viewings Booked", sub: "This quarter" },
-            { val: `${counts.rate}%`, label: "Response Rate", sub: "AI follow-up" },
-            { val: `${counts.agents}+`, label: "Agents Served", sub: "Across SA" },
-          ].map((s, i) => (
+          {stats.map((s, i) => (
             <div key={i} style={{
               flex: "1 1 160px", padding: "26px 28px",
-              borderRight: i < 2 ? "1px solid rgba(0,212,255,0.08)" : "none",
+              borderRight: i < stats.length - 1 ? "1px solid rgba(212,175,55,0.08)" : "none",
               position: "relative", overflow: "hidden",
             }}>
               <div className="shimmer-bg" style={{ position: "absolute", inset: 0, pointerEvents: "none" }} />
-              <div style={{ fontSize: "clamp(28px,4vw,40px)", fontWeight: 900, color: "#00d4ff", letterSpacing: "-0.03em", lineHeight: 1, marginBottom: 6 }}>{s.val}</div>
+              <div style={{ fontSize: "clamp(24px,3.4vw,34px)", fontWeight: 900, color: "#d4af37", letterSpacing: "-0.03em", lineHeight: 1, marginBottom: 6 }}>{s.val}</div>
               <div style={{ fontSize: 14, fontWeight: 700, color: "#e2e8f0", marginBottom: 2 }}>{s.label}</div>
               <div style={{ fontSize: 12, color: "#64748b" }}>{s.sub}</div>
             </div>
           ))}
         </div>
 
-        {/* Trust */}
-        <div style={{ marginTop: 44, display: "flex", flexWrap: "wrap", alignItems: "center", gap: 20 }}>
-          <span style={{ fontSize: 13, color: "#475569", fontWeight: 500 }}>Trusted by agents at:</span>
-          {["RE/MAX", "Seeff", "Pam Golding", "Rawson", "Engel & Völkers"].map(b => (
-            <span key={b} style={{ fontSize: 12, fontWeight: 800, color: "#334155", letterSpacing: "0.07em", textTransform: "uppercase" }}>{b}</span>
-          ))}
-        </div>
+        {/* Trust line removed — no real client relationships with named
+            brands exist yet. Replace this with real logos once you have
+            actual paying clients who agree to be named. */}
       </div>
     </section>
   );

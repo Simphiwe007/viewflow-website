@@ -1,6 +1,8 @@
 "use client";
 
 const CALENDLY = "https://calendly.com/viewflow-system/30min";
+// TODO: replace with your real WhatsApp number in E.164 format (e.g. 27821234567)
+const WHATSAPP_NUMBER = "27655815144";
 
 export default function FinalCTA() {
   return (
@@ -10,7 +12,7 @@ export default function FinalCTA() {
         position: "absolute", top: "50%", left: "50%",
         transform: "translate(-50%,-50%)",
         width: 600, height: 600,
-        background: "radial-gradient(circle, rgba(0,212,255,0.08) 0%, transparent 70%)",
+        background: "radial-gradient(circle, rgba(212,175,55,0.08) 0%, transparent 70%)",
         pointerEvents: "none", filter: "blur(40px)",
       }} />
       <div className="neon-line" style={{ position: "absolute", top: 0, left: 0, right: 0 }} />
@@ -19,11 +21,11 @@ export default function FinalCTA() {
 
         <div style={{
           display: "inline-flex", alignItems: "center", gap: 8,
-          background: "rgba(0,212,255,0.07)", border: "1px solid rgba(0,212,255,0.2)",
+          background: "rgba(212,175,55,0.07)", border: "1px solid rgba(212,175,55,0.2)",
           borderRadius: 100, padding: "6px 18px", marginBottom: 32,
         }}>
-          <span className="pulse-dot" style={{ width: 6, height: 6, borderRadius: "50%", background: "#10b981", display: "inline-block" }} />
-          <span style={{ fontSize: 13, fontWeight: 700, color: "#10b981", letterSpacing: "0.06em", textTransform: "uppercase" }}>Limited availability — 2 spots remaining this month</span>
+          <span className="pulse-dot" style={{ width: 6, height: 6, borderRadius: "50%", background: "#d4af37", display: "inline-block" }} />
+          <span style={{ fontSize: 13, fontWeight: 700, color: "#d4af37", letterSpacing: "0.06em", textTransform: "uppercase" }}>Onboarding founding clients now</span>
         </div>
 
         <h2 style={{
@@ -59,13 +61,13 @@ export default function FinalCTA() {
               color: "#64748b", textDecoration: "none", fontSize: 14,
               transition: "color 0.2s",
             }}
-              onMouseEnter={e => e.currentTarget.style.color = "#00d4ff"}
+              onMouseEnter={e => e.currentTarget.style.color = "#d4af37"}
               onMouseLeave={e => e.currentTarget.style.color = "#64748b"}
             >
               <svg width={16} height={16} fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
               ViewFlow-System@outlook.com
             </a>
-            <a href="https://wa.me/27000000000" target="_blank" rel="noopener noreferrer" style={{
+            <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" style={{
               display: "inline-flex", alignItems: "center", gap: 8,
               color: "#64748b", textDecoration: "none", fontSize: 14,
               transition: "color 0.2s",

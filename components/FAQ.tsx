@@ -2,13 +2,13 @@
 import { useState } from "react";
 
 const faqs = [
-  { q: "How quickly can I go live?", a: "Most agents go live within 48 hours of their onboarding call. We handle the entire setup — all you need to do is give us access to your calendar and answer a few questions about your business." },
+  { q: "How quickly can I go live?", a: "You'll typically go live within 48 hours of your onboarding call. We handle the entire setup — all you need to do is give us access to your calendar and answer a few questions about your business." },
   { q: "Do I need technical skills to use this?", a: "Zero. You'll log into a clean dashboard and see your leads, pipeline stages, and booked appointments. Everything is automated in the background. If you can check WhatsApp, you can use ViewFlow." },
-  { q: "What platforms does it integrate with?", a: "We integrate with Property24, Private Property, your existing WhatsApp, Gmail/Outlook email, Google Calendar, and more. If you're on a platform we don't list, tell us — we'll build the integration." },
-  { q: "Will the automated messages feel robotic to my leads?", a: "No. Our sequences are written specifically for South African real estate conversations. They're conversational, professional, and personalised with the lead's name and property details. Many agents say leads compliment their follow-up." },
+  { q: "What platforms does it integrate with?", a: "We integrate with your existing WhatsApp and email, plus calendar booking for viewings. Ask us about your specific listing platforms on the call — if we don't support it yet, we'll tell you honestly and talk through options." },
+  { q: "Will the automated messages feel robotic to my leads?", a: "That's the goal to avoid — every sequence is written specifically for South African real estate conversations: conversational, professional, and personalised with the lead's name and property details, not generic templates." },
   { q: "What happens if a lead replies with something complex?", a: "The AI handles common responses automatically. Anything complex or out-of-scope gets flagged and forwarded to you immediately with full context, so you can step in at the right moment." },
-  { q: "Can I cancel anytime?", a: "Yes. No lock-in contracts. If you want to cancel, give us 30 days notice. We'll also export all your lead data so you keep everything you've built." },
-  { q: "Is this only for residential agents?", a: "Primarily yes — but we've also worked with commercial agents. Book a call and we'll tell you honestly whether it's the right fit for your specific market." },
+  { q: "Can I cancel anytime?", a: "Yes, no lock-in contracts. We'll also export all your lead data so you keep everything you've built." },
+  { q: "Is this only for residential agents?", a: "Primarily yes — but book a call and we'll tell you honestly whether it's the right fit for your specific market, including commercial." },
   { q: "What makes ViewFlow different from other CRMs?", a: "We're not a CRM — we're a done-for-you automation system. A CRM stores your data. ViewFlow actively follows up, qualifies, and books viewings on your behalf. It does the work." },
 ];
 
@@ -34,7 +34,7 @@ export default function FAQ() {
           {faqs.map((f, i) => (
             <div key={i} style={{
               background: "rgba(15,23,41,0.8)", backdropFilter: "blur(20px)",
-              border: `1px solid ${open === i ? "rgba(0,212,255,0.3)" : "rgba(0,212,255,0.08)"}`,
+              border: `1px solid ${open === i ? "rgba(212,175,55,0.3)" : "rgba(212,175,55,0.08)"}`,
               borderRadius: 14, overflow: "hidden", transition: "all 0.25s ease",
             }}>
               <button onClick={() => setOpen(open === i ? null : i)} style={{
@@ -42,14 +42,14 @@ export default function FAQ() {
                 padding: "22px 28px", display: "flex", alignItems: "center", justifyContent: "space-between",
                 gap: 16, textAlign: "left",
               }}>
-                <span style={{ fontSize: 16, fontWeight: 700, color: open === i ? "#00d4ff" : "#f1f5f9", lineHeight: 1.4, transition: "color 0.2s" }}>{f.q}</span>
+                <span style={{ fontSize: 16, fontWeight: 700, color: open === i ? "#d4af37" : "#f1f5f9", lineHeight: 1.4, transition: "color 0.2s" }}>{f.q}</span>
                 <span style={{
                   width: 28, height: 28, borderRadius: "50%",
-                  background: open === i ? "rgba(0,212,255,0.15)" : "rgba(255,255,255,0.05)",
+                  background: open === i ? "rgba(212,175,55,0.15)" : "rgba(255,255,255,0.05)",
                   display: "flex", alignItems: "center", justifyContent: "center",
                   flexShrink: 0, transition: "all 0.3s ease",
                   transform: open === i ? "rotate(45deg)" : "rotate(0deg)",
-                  color: open === i ? "#00d4ff" : "#64748b",
+                  color: open === i ? "#d4af37" : "#64748b",
                 }}>
                   <svg width={14} height={14} fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
                     <path d="M12 5v14M5 12h14" />

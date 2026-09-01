@@ -28,7 +28,7 @@ export default function Navbar() {
         padding: scrolled ? "10px 0" : "18px 0",
         background: scrolled ? "rgba(2,8,23,0.96)" : "transparent",
         backdropFilter: scrolled ? "blur(24px)" : "none",
-        borderBottom: scrolled ? "1px solid rgba(0,212,255,0.1)" : "none",
+        borderBottom: scrolled ? "1px solid rgba(212,175,55,0.1)" : "none",
         transition: "all 0.35s ease",
       }}>
         <div style={{ maxWidth: 1200, margin: "0 auto", padding: "0 24px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
@@ -37,15 +37,15 @@ export default function Navbar() {
           <a href="#" style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: 10 }}>
             <div style={{
               width: 40, height: 40,
-              background: "linear-gradient(135deg,#00d4ff,#7c3aed)",
+              background: "linear-gradient(135deg,#d4af37,#a67c00)",
               borderRadius: 10,
               display: "flex", alignItems: "center", justifyContent: "center",
-              fontWeight: 900, fontSize: 19, color: "#fff",
-              boxShadow: "0 0 20px rgba(0,212,255,0.4)",
+              fontWeight: 900, fontSize: 19, color: "#020817",
+              boxShadow: "0 0 20px rgba(212,175,55,0.4)",
               flexShrink: 0,
             }}>V</div>
             <span style={{ fontSize: 17, fontWeight: 800, color: "#f1f5f9", letterSpacing: "-0.02em" }}>
-              ViewFlow <span style={{ color: "#00d4ff" }}>Systems</span>
+              ViewFlow <span style={{ color: "#d4af37" }}>Systems</span>
             </span>
           </a>
 
@@ -56,7 +56,7 @@ export default function Navbar() {
                 color: "#94a3b8", textDecoration: "none", fontSize: 14, fontWeight: 500,
                 transition: "color 0.2s",
               }}
-                onMouseEnter={e => (e.currentTarget.style.color = "#00d4ff")}
+                onMouseEnter={e => (e.currentTarget.style.color = "#d4af37")}
                 onMouseLeave={e => (e.currentTarget.style.color = "#94a3b8")}
               >{l.label}</a>
             ))}
@@ -66,13 +66,13 @@ export default function Navbar() {
           <div className="desktop-only" style={{ display: "flex", alignItems: "center", gap: 12 }}>
             <a href={CALENDLY} target="_blank" rel="noopener noreferrer"
               style={{
-                background: "linear-gradient(135deg,#00d4ff,#0099cc)",
+                background: "linear-gradient(135deg,#d4af37,#a67c00)",
                 color: "#020817", fontWeight: 800, padding: "10px 22px",
                 borderRadius: 8, textDecoration: "none", fontSize: 14,
-                boxShadow: "0 0 18px rgba(0,212,255,0.3)", transition: "all 0.3s",
+                boxShadow: "0 0 18px rgba(212,175,55,0.3)", transition: "all 0.3s",
               }}
-              onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.boxShadow = "0 8px 30px rgba(0,212,255,0.5)"; }}
-              onMouseLeave={e => { e.currentTarget.style.transform = ""; e.currentTarget.style.boxShadow = "0 0 18px rgba(0,212,255,0.3)"; }}
+              onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.boxShadow = "0 8px 30px rgba(212,175,55,0.5)"; }}
+              onMouseLeave={e => { e.currentTarget.style.transform = ""; e.currentTarget.style.boxShadow = "0 0 18px rgba(212,175,55,0.3)"; }}
             >Book Free Audit →</a>
           </div>
 
@@ -90,7 +90,7 @@ export default function Navbar() {
         {/* MOBILE MENU */}
         {menuOpen && (
           <div style={{
-            background: "rgba(2,8,23,0.98)", borderTop: "1px solid rgba(0,212,255,0.1)",
+            background: "rgba(2,8,23,0.98)", borderTop: "1px solid rgba(212,175,55,0.1)",
             padding: "16px 24px 28px",
           }}>
             {links.map(l => (
@@ -104,7 +104,7 @@ export default function Navbar() {
             ))}
             <a href={CALENDLY} target="_blank" rel="noopener noreferrer"
               style={{
-                display: "block", background: "linear-gradient(135deg,#00d4ff,#0099cc)",
+                display: "block", background: "linear-gradient(135deg,#d4af37,#a67c00)",
                 color: "#020817", fontWeight: 800, padding: "15px 24px",
                 borderRadius: 8, textDecoration: "none", fontSize: 15,
                 textAlign: "center", marginTop: 20,

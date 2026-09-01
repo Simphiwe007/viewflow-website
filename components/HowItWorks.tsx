@@ -3,17 +3,17 @@
 const CALENDLY = "https://calendly.com/viewflow-system/30min";
 
 const steps = [
-  { num: "01", icon: "🔍", title: "Free Pipeline Audit", desc: "We jump on a 30-minute call, analyse your current lead flow, and show you exactly where you're losing money. No fluff — just data and clarity.", duration: "30 min call", color: "#00d4ff" },
-  { num: "02", icon: "⚙️", title: "Custom System Build", desc: "We build your entire automated pipeline — lead capture, AI qualification, WhatsApp/email follow-up sequences, and calendar booking. Fully customised.", duration: "24–48 hours", color: "#7c3aed" },
-  { num: "03", icon: "🚀", title: "Go Live & Train", desc: "Your system launches. We walk you through your live dashboard, show you what's running, and make sure you know exactly how to review results.", duration: "Day 2–3", color: "#06b6d4" },
-  { num: "04", icon: "📈", title: "Viewings Roll In", desc: "Leads come in, AI qualifies them, sequences run automatically, appointments get booked into your calendar. You just show up for viewings.", duration: "Ongoing", color: "#10b981" },
+  { num: "01", icon: "🔍", title: "Free Pipeline Audit", desc: "We jump on a 30-minute call, analyse your current lead flow, and show you exactly where you're losing money. No fluff — just data and clarity.", duration: "30 min call", color: "#d4af37" },
+  { num: "02", icon: "⚙️", title: "Custom System Build", desc: "We build your entire automated pipeline — lead capture, AI qualification, WhatsApp/email follow-up sequences, and calendar booking. Fully customised.", duration: "24–48 hours", color: "#a67c00" },
+  { num: "03", icon: "🚀", title: "Go Live & Train", desc: "Your system launches. We walk you through your live dashboard, show you what's running, and make sure you know exactly how to review results.", duration: "Day 2–3", color: "#d4af37" },
+  { num: "04", icon: "📈", title: "Viewings Roll In", desc: "Leads come in, AI qualifies them, sequences run automatically, appointments get booked into your calendar. You just show up for viewings.", duration: "Ongoing", color: "#a67c00" },
 ];
 
 export default function HowItWorks() {
   return (
     <section id="how-it-works" style={{
       padding: "120px 0", position: "relative",
-      background: "linear-gradient(180deg, transparent 0%, rgba(0,212,255,0.02) 50%, transparent 100%)",
+      background: "linear-gradient(180deg, transparent 0%, rgba(212,175,55,0.02) 50%, transparent 100%)",
     }}>
       <div style={{ maxWidth: 1200, margin: "0 auto", padding: "0 24px" }}>
 
@@ -21,16 +21,16 @@ export default function HowItWorks() {
         <div style={{ textAlign: "center", marginBottom: 80 }}>
           <div style={{
             display: "inline-flex", alignItems: "center", gap: 8,
-            background: "rgba(16,185,129,0.07)", border: "1px solid rgba(16,185,129,0.2)",
+            background: "rgba(212,175,55,0.07)", border: "1px solid rgba(212,175,55,0.2)",
             borderRadius: 100, padding: "6px 18px", marginBottom: 20,
           }}>
-            <span style={{ fontSize: 13, fontWeight: 700, color: "#10b981", letterSpacing: "0.06em", textTransform: "uppercase" }}>Simple Process</span>
+            <span style={{ fontSize: 13, fontWeight: 700, color: "#d4af37", letterSpacing: "0.06em", textTransform: "uppercase" }}>Simple Process</span>
           </div>
           <h2 style={{ fontSize: "clamp(32px,5vw,56px)", fontWeight: 900, letterSpacing: "-0.03em", lineHeight: 1.1, marginBottom: 20 }}>
             From Zero to <span className="gradient-text">Fully Automated</span><br />in 4 Steps
           </h2>
           <p style={{ fontSize: 18, color: "#64748b", maxWidth: 480, margin: "0 auto" }}>
-            Most agents are up and running within 48 hours of our first call.
+            You'll typically be up and running within 48 hours of our first call.
           </p>
         </div>
 
@@ -42,7 +42,7 @@ export default function HowItWorks() {
               {i < steps.length - 1 && (
                 <div className="desktop-only" style={{
                   position: "absolute", top: 60, right: "-16px", width: 32, height: 1,
-                  background: "linear-gradient(90deg, rgba(0,212,255,0.3), transparent)",
+                  background: "linear-gradient(90deg, rgba(212,175,55,0.3), transparent)",
                   display: "block",
                 }} />
               )}
@@ -81,17 +81,17 @@ export default function HowItWorks() {
         {/* CTA block */}
         <div style={{
           textAlign: "center", padding: "64px 40px",
-          background: "rgba(15,23,41,0.6)", border: "1px solid rgba(0,212,255,0.12)",
+          background: "rgba(15,23,41,0.6)", border: "1px solid rgba(212,175,55,0.12)",
           borderRadius: 24, position: "relative", overflow: "hidden",
         }}>
           <div style={{
             position: "absolute", inset: 0,
-            background: "radial-gradient(ellipse at 50% 0%, rgba(0,212,255,0.07) 0%, transparent 60%)",
+            background: "radial-gradient(ellipse at 50% 0%, rgba(212,175,55,0.07) 0%, transparent 60%)",
             pointerEvents: "none",
           }} />
           <div style={{ position: "relative" }}>
-            <p style={{ fontSize: 13, color: "#10b981", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 16 }}>
-              ⚡ Limited spots — we only onboard 5 new agents per month
+            <p style={{ fontSize: 13, color: "#d4af37", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 16 }}>
+              ⚡ Onboarding founding clients now — hands-on setup support included
             </p>
             <h3 style={{ fontSize: "clamp(26px,4vw,42px)", fontWeight: 900, color: "#f1f5f9", letterSpacing: "-0.03em", marginBottom: 16 }}>
               Ready to stop losing leads?
